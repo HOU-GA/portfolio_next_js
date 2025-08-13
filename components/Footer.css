@@ -1,0 +1,82 @@
+.footer-container {
+    margin-top: 3rem;
+  }
+  
+  .footer-card {
+    border-radius: 0;
+    border: none;
+    background: #2d3748;
+    color: white;
+  }
+  
+  .footer-body {
+    padding: 2rem;
+  }
+  
+  .footer-content {
+    text-align: center;
+  }
+  
+  .footer-title {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    color: #f7fafc;
+  }
+  
+  .footer-subtitle {
+    color: #a0aec0;
+    margin-bottom: 1.5rem;
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+  
+  .icon {
+    font-size: 1.8rem;
+    color: #cbd5e0;
+    transition: all 0.3s ease;
+  }
+  
+  .icon:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+  }
+  
+  .contact-info {
+    margin-top: 1rem;
+    color: #a0aec0;
+    line-height: 1.6;
+  }
+  
+  .footer-copyright {
+    background: #1a202c;
+    color: #718096;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Effet au survol spécifique pour chaque icône */
+  a[href*="github"]:hover .icon {
+    color: #6e5494;
+  }
+  
+  a[href*="twitter"]:hover .icon {
+    color: #1da1f2;
+  }
+  
+  a[href*="linkedin"]:hover .icon {
+    color: #0a66c2;
+  }
+  
+  a[href^="mailto"]:hover .icon {
+    color: #d44638;
+  }
+  
+  a[href^="tel"]:hover .icon {
+    color: #34d399;
+  }
